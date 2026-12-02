@@ -30,12 +30,12 @@ title                    : "Neva Hall's Professional Portfolio" # the name shown
 author:
   name     : "Neva Hall"
   avatar   : "bio-photo.jpg"
-  bio      : "Senior, School of Communication, Virginia Tech."
+  bio      : "I am a Virginia Tech senior studying communication and professional sales, passionate about authentic communication, building meaningful relationships, and driving business success."
   location : "Blacksburg, VA"
   email    : "nevahall25@vt.edu"
   github   : "nevahall"    # username only, no URL — set blank to hide
-  instagram: "robinhokie"    # username only, no URL — set blank to hide
-  linkedin : "robinhokie"    # username only, no URL — set blank to hide
+  instagram: ""    # username only, no URL — set blank to hide
+  linkedin : "neva-hall-bb248b228"    # username only, no URL — set blank to hide
 # ============================================================
 # END EDIT ZONE
 # Academicpages config continues below this point.
