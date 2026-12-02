@@ -7,40 +7,46 @@ redirect_from:
   - /resume
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN CV. DO NOT SUBMIT ROBIN HOKIE'S CREDENTIALS.   -->
-<!-- ============================================================ -->
-
 {% include base_path %}
 
 ## Education
 
 **Virginia Tech**, Blacksburg, VA
 B.A. in Communication, expected May 2027
-Concentration: Strategic Communication and Digital Media
-Minor: Tech for Humanity
+Minor: Professional Sales 
 
 ## Professional Experience
 
-**Content Coordinator** — Blacksburg Housing Equity Coalition (2024–present)
-- Write and edit community newsletters, grant narratives, and social media content
-- Developed plain-language guide to housing assistance programs (2,400 words,
-  translated into Spanish with assistance from bilingual staff)
-- Introduced an editorial workflow for AI-assisted drafting with disclosure standards
+**Marketing Intern** — The Village at Woods Edge, 2025-2026
+- Creating social media content promoting events and resident programs, using a monthly content calendar plan  
+- Assist with event marketing, audience engagement initiatives, and client relationship building 
+- Collaborating with the marketing team on event management, marketing campaigns, and newsletter writing
+- Took part in a variety of professional meetings with potential clients, becoming educated in the sales process 
 
-**Content Writing Intern** — Roanoke Valley Marketing Group (Summer 2024)
-- Drafted web copy, email campaigns, and blog posts for six regional clients
-- Participated in agency-wide transition to AI drafting tools; contributed to internal
-  style guide update addressing AI-generated content review
+**Waitress** — The Village at Woods Edge, 2022-Present as needed 
+- Providing professional customer service to residents and outside guests
+- Communicating effectively with coworkers and customers
+- Handling payments accurately  
+  
+## Skills, Exeperience, and Certifications
 
-## Skills
+### Skills
+- Written Communication
+- Social Media Marketing
+- Content Creation
+- Team Collaboration
+- Relationship Building
+- Professional Sales 
 
-- Writing and editing for multiple registers and audiences
+### Certifications 
+- SmartFox Salesforce Trailhead CRM Badge
+- Hubspot CRM Certification 
+- Pinterest Academy Skills Badge - Performance Essentials, Advertising Essentials, Shopping Essentials
+- TikTok Academy - Creative Planning Achievement, Creative Production Achievement 
+
+### Experience
 - Markdown, GitHub Pages, basic HTML
-- APA and AP style
-- HokieAI, ChatGPT (disclosure-compliant use)
-- Spanish (conversational)
+- Adobe Software Experience- Indesign, Photoshop, PremierePro
 
 ## Coursework Represented in This Portfolio
 
