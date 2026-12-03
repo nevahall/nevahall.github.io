@@ -51,17 +51,20 @@ Minor: Professional Sales
 ## Coursework Represented in This Portfolio
 
 - CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
-- CMST 4544: Public Relations Campaigns (Junior, Spring 2026)
-- CMST 3614: Organizational Communication (Junior, Fall 2025)
-- CMST 3054: Digital Media Writing (Sophomore, Fall 2024)
-- CMST 2074: Interpersonal Communication (Freshman, Spring 2024)
-- CMST 1016: Introduction to Public Speaking (Freshman, Fall 2023)
+- CMST 2034: Visual Media (Senior, Fall 2026)
+- MKTG 4554: Principles of Professional Selling (Junior, Spring 2026)
+- ENGL 1106: First Year Writing (Junior, Fall 2025)
+- Internship Experience 
 
 ## Additional Relevant Coursework
 
-- CMST 3224: Communication Theory
-- ENGL 2024: AI and Writing
-- PHIL 1404: Ethics and Technology
+- CMST 3124: Interpersonal Communication
+- COMM 2004: Public Speaking
+- HTM 3424: Event Management
+- COMM 2014: Communication Principles of Teamwork
+- MKTG 4054: Sales Technology
+- COMM 2024: Media Writing
+- JMC 4264: Social Media Theory & Practice 
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE. REPLACE WITH YOUR OWN CV ABOVE THIS LINE.   -->
