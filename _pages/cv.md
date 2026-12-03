@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 {% include base_path %}
-
+[Download my résumé (PDF)](/files/neva-hall-resume.pdf)
 ## Education
 
 **Virginia Tech**, Blacksburg, VA
