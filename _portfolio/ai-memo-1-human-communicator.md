@@ -34,7 +34,7 @@ Although artificial intelligence can generate professional and persuasive social
 
 ## Full Presentation
 
-[View my full Intentio Algorithmi Presentation (PDF)](/files/intentio-algorithmi-presentation.pdf)
+[View my full Intentio Algorithmi Presentation (PDF)](https://nevahall.github.io/files/intentio-algorithmi-presentation.pdf)
 
 ---
 
