@@ -1,10 +1,10 @@
 ---
-title: "AI Analysis Memo 1: What a Human Communicator Brings"
-excerpt: "A landscape analysis memo making the case for the human communicator in an AI-shaped hiring market."
+title: "*Intentio Algorithmi* Presentation"
+excerpt: "A presentation running an analysis of a real case using the four intentions by Umberto Eco"
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
-date: 2026-09-02
+date: 2026-11-02
 ---
 
 <!-- ============================================================ -->
@@ -12,41 +12,27 @@ date: 2026-09-02
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** AI Analysis Memo 1 — Landscape Analysis
-**Submitted:** September 2, 2026
-**Audience:** Hiring manager, mid-size communications agency
+**Assignment:** *Intentio Algorithmi* Presentation 
+**Submitted:** November 2, 2026
+**Audience:** Professor Carlos Evia, Students of CMST 4714
 
 ---
+## The Work
 
-**TO:** Search Committee, Communications Associate Position
-**FROM:** Robin Hokie
-**DATE:** September 2, 2026
-**RE:** Why hire a human communicator in 2026
+For this presentation, I analyzed the differences between a human-written Instagram caption and an AI-generated Instagram caption. The purpose of this presentation was to explore how the four intentions influence the creation and interpretation of a message. 
 
-The question is fair: your agency can generate a first draft in under thirty seconds.
-Why pay a communicator to do what a language model does faster and cheaper?
+### The Four Intentions 
 
-Here is my answer, written before I have the theoretical vocabulary this course will
-give me, from what I know now.
+- **Intentio Auctoris:** The intention of the human author when creating a message
+- **Intentio Operis:** The meaning communicated through the text itself
+- **Intentio Lectoris:** The audience's interpretation of the message
+- **Intentio Algorithmi:** The influence of the algorithm on the creation and meaning of a message
 
-A language model produces text that is statistically appropriate to a context. It is
-very good at this. But appropriate and *right* are not the same thing. When I wrote the
-housing equity guide for the Blacksburg coalition, the challenge was not producing
-grammatically correct sentences about Section 8 eligibility. The challenge was earning
-the trust of readers who had concrete, historical reasons to distrust any official
-document, and writing in a way that neither condescended nor omitted. That is not an
-optimization problem. It is a relational and ethical judgment, and it required knowing
-the community, not just the subject.
+### Key Findings
 
-I am also making an argument this agency is not yet making to your clients: that the
-provenance of content matters. That an audience increasingly wants to know whether they
-are reading a person or a system, and that the answer changes what the content means to
-them. A communicator who can articulate that argument, and build a workflow that makes
-the distinction legible, is worth hiring now — before your clients start asking for it.
+Although artificial intelligence can generate professional and persuasive social media content, human communicators bring personal experience, creativity, emotional understanding, and knowledge of their intended audience. This comparison demonstrates the importance of human judgment when using AI as a communication tool.
 
-I am not arguing against AI tools. I use them and will continue to. I am arguing that
-the communicator who uses them well, and knows when not to, is the one worth hiring.
-
+## Full Presentation 
 ---
 
 **Reflection** *(added for portfolio)*
