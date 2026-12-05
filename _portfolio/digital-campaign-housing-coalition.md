@@ -1,10 +1,10 @@
 ---
-title: "Digital Campaign Plan: Blacksburg Housing Equity Coalition"
-excerpt: "A social media content campaign built for a real nonprofit client in my digital media writing course."
+title: "Sales Partner Assessment: Hubbard Peanut Company"
+excerpt: "A collaborative assessment of Hubbard Peanut Company's sales strategies, exploring how CRM systems, customer data, and emerging technologies support business growth and customer relationships."
 collection: portfolio
-course: "CMST 3054: Digital Media Writing"
-term: "Fall 2024"
-date: 2024-11-20
+course: "MKTG 4554: Principles of Professional Selling"
+term: "Spring 2026"
+date: 2026-2-11
 ---
 
 <!-- ============================================================ -->
@@ -12,52 +12,21 @@ date: 2024-11-20
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** Client-Based Digital Campaign Plan (semester-long project)
-**Submitted:** November 20, 2024
-**Client:** Blacksburg Housing Equity Coalition (where I had just started as a
-volunteer content writer)
-**Audience:** Course instructor, client contact, and class critique panel
+**Assignment:** Sales Partner Assessment (A group project analyzing sales strategies of a company of our choosing)
+**Submitted:** February 11, 2026
+**Client:** Hubbard Peanut Company 
+**Audience:** Course Professor, Class Audience
+---
+
+## Full Presentation
+
+[View Sales Partner Assessment Presentation (PDF)](/files/sales-partner-assessment.pdf)
 
 ---
 
-## Campaign brief
+**Reflection** 
 
-The coalition needed a four-week social content plan to promote a plain-language guide
-to housing assistance programs ahead of the county's application deadline. My plan
-covered platform selection, a content calendar, sample posts, and a short measurement
-plan.
-
-**Platform decision:** I recommended Facebook over Instagram as the primary platform,
-against my initial instinct, after looking at the coalition's actual audience data —
-older residents and non-English-dominant households were disproportionately reached
-through Facebook groups run by local churches and civic associations. This was the
-first time a class project forced me to design for a documented audience instead of an
-assumed one.
-
-**Sample post (Week 2, English/Spanish pair):**
-
-> Need help applying for housing assistance before the December 1 deadline? Our free
-> guide walks you through it step by step — no jargon, no wrong answers. Link in bio,
-> or stop by our Wednesday office hours at the community center.
->
-> ¿Necesita ayuda para solicitar asistencia de vivienda antes del 1 de diciembre?
-> Nuestra guía gratuita lo explica paso a paso. Enlace en la biografía, o visítenos los
-> miércoles en el centro comunitario.
-
-**Measurement plan:** link clicks to the guide, office-hours attendance during the
-campaign window, and — since the coalition explicitly did not want vanity metrics —
-a follow-up count of completed applications where the client was able to track them.
-
----
-
-**Reflection** *(added for portfolio)*
-
-This was the first project where "know your audience" stopped being a slogan and
-became a set of decisions I had to defend to a real client who would use my work. The
-platform-selection reversal is the part I'm proudest of: my first draft optimized for
-what looked good in class, and the client's actual usage data made me redo it. That
-habit — check what you assume against what you can verify — is the same instinct I now
-apply to auditing AI-drafted content for algorithmic audience assumptions in CMST 4714.
+This Sales Partner Assessment was a meaningful experience because Hubbard Peanut Company, also known as Hubs Peanuts, is a local business in my hometown area. Having the opportunity to interview Marshall Rabil, the company's owner and CEO, made this assignment particularly interesting and allowed me to gain a deeper understanding of a business within my own community. Through this project, I learned how companies leverage sales technology, customer relationship management systems, and data analytics to improve their sales and marketing efforts. I also gained a greater appreciation for how businesses can incorporate modern technology while maintaining their traditional brand identity and personal customer relationships. This experience strengthened my professional interviewing and collaboration while allowing me to connect concepts from my professional sales coursework to real business practices.
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->
