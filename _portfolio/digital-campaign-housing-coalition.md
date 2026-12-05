@@ -21,7 +21,7 @@ date: 2026-2-11
 
 ## Full Presentation
 
-[View Sales Partner Assessment Presentation (PDF)](/files/sales-partner-assessment.pdf)
+[View Sales Partner Assessment Presentation (PDF)]({{ base_path }}/files/sales-partner-assessment.pdf)
 
 ---
 
