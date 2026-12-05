@@ -1,12 +1,11 @@
 ---
 permalink: /
-title: "About"
+title: "About Me"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
-About Me
 
 I am a senior at Virginia Tech majoring in Communication with a minor in Professional Sales, and I plan to graduate in May 2027. I am originally from a small town called Southampton County, Virginia, and with two VT legacy parents, you could say being a Hokie is in my blood. As I have progressed through my academic and working career, I have developed a strong interest in marketing, public relations, professional sales and strategic communication. I have always been labeled by peers as a great communicator, writer and speaker. As I began my college career, I felt that this was something to take advantage of. Throughout my experiences, I have discovered a passion for building meaningful relationships with people, creating engaging content and understanding how effective and authentic communication contributes to the success of an organization.
 
