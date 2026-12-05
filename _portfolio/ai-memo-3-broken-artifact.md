@@ -23,7 +23,7 @@ date: 2026-7-21
 
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection** 
 
 During my marketing internship at The Village at Woods Edge, I gained hands-on experience in social media management, content creation, and event promotion. Creating promotional videos, such as the Life in Full Bloom TikTok, allowed me to combine my creativity with strategic communication to increase brand awareness and encourage community engagement. Throughout my internship, I contributed to growing the company's TikTok following from 23 to 107 followers within 60 days, representing approximately 365% growth. This experience taught me the importance of understanding a target audience, maintaining a consistent brand voice, and creating content that resonates with viewers. It also reinforced my belief that human creativity and authentic storytelling are essential, even as technology and artificial intelligence continue to shape the marketing industry.
 
