@@ -14,7 +14,7 @@ date: 2026-10-13
 
 **Assignment Description:** For my Visual Media course at Virginia Tech, I created a five-page magazine for Echo Collectives, a conceptual clothing brand focused on sustainability and comfort. Using Adobe InDesign, I developed a magazine cover and two interior spreads that communicated the brand's mission, showcased its products, and visual identity. Throughout the magazine, I incorporated earthy colors, consistent typography, original photography, and nature inspired design elements to create a cohesive publication. The magazine emphasizes the brand's central message, "Wear Your Values," while demonstrating how visual communication can connect consumers with a brand's purpose.
 
-** View Magazine Sample
+**View Magazine Sample**
 
 [View Echo Collectives Magazine Project (PDF)](/files/magazine-project.pdf)
 
