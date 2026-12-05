@@ -16,6 +16,7 @@ date: 2026-2-11
 **Submitted:** February 11, 2026
 **Client:** Hubbard Peanut Company 
 **Audience:** Course Professor, Class Audience
+**My Role:** Conducting the main interview while my group members and I had equal roles in slide design and oral presentation
 ---
 
 ## Full Presentation
