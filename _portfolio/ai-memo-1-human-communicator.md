@@ -1,6 +1,6 @@
 ---
 title: "*Intentio Algorithmi* Presentation"
-excerpt: "A presentation running an analysis of a real case using the four intentions by Umberto Eco"
+excerpt: "A presentation running an analysis of a real case using the four intentions by Umberto Eco."
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
