@@ -1,10 +1,10 @@
 ---
-title: "Conflict Style Analysis: A Case Study from My First Campus Job"
-excerpt: "An applied paper analyzing a real workplace conflict through interpersonal communication theory."
+title: "How is AI Affecting Sales, And at What Point Does Using it For Customer Targeting Become Unethical?"
+excerpt: "A researched popular science article examining how artificial intelligence is transforming sales and customer targeting while raising ethical concerns surrounding consumer privacy, personalization, and manipulation."
 collection: portfolio
-course: "CMST 2074: Interpersonal Communication"
-term: "Spring 2024"
-date: 2024-04-15
+course: "ENGL 1106: First Year Writing"
+term: "Spring 2026"
+date: 2026-04-20
 ---
 
 <!-- ============================================================ -->
@@ -12,50 +12,25 @@ date: 2024-04-15
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** Applied Conflict Style Analysis (1,500 words)
-**Submitted:** April 15, 2024
+**Assignment:** Researched Popular Science Article
+**Submitted:** April 20, 2026
 **Audience:** Course instructor and peer reviewers
+
+## View Article Here
+
+[Read My Research Article (PDF)](/files/ai-sales-research-paper.pdf)
 
 ---
 
 ## Summary
 
-For this assignment I analyzed a real conflict from my first campus job, in the
-dining hall, between myself and a shift lead over how closing-shift tasks were being
-divided. Using the dual-concerns model of conflict styles (competing, avoiding,
-accommodating, compromising, collaborating), I traced how my own default style
-—avoiding, because I was new and didn't want to seem difficult—actually prolonged the
-conflict rather than resolving it.
-
-The paper walks through three stages:
-
-1. **What happened.** A factual account of two closing shifts where task division felt
-   unequal, and how each of us communicated (or failed to communicate) about it.
-2. **Style diagnosis.** I identified my own avoiding style and my shift lead's
-   competing style, and explained — using course concepts on power and relational
-   history — why those two styles combined to escalate rather than resolve the issue.
-3. **What collaborating would have looked like.** A rewritten version of the
-   conversation I should have had in week one, applying active listening and
-   interest-based (not position-based) framing.
-
-## Key concept applied
-
-The paper leans on the distinction between **content conflict** (the actual task
-division) and **relationship conflict** (what the disagreement implied about respect
-and standing on the team) — a distinction I had not had language for before this
-course, despite having lived through plenty of both kinds of conflict already.
+For my ENGL 1106 course at Virginia Tech, I developed a researched popular science article exploring the growing influence of artificial intelligence in sales, marketing, and customer targeting. My research focused on how businesses use AI to analyze consumer behavior, personalize advertisements, automate sales processes, and improve operational efficiency. The article also examines the ethical challenges associated with these advancements, including data privacy, algorithmic bias, psychological manipulation, and consumer autonomy. Through academic research and real examples, I explored how companies can balance technological innovation with ethical responsibility while maintaining consumer trust. The purpose of this article was to communicate a relevant technological issue in a way that was accessible and engaging to a general audience.
 
 ---
 
 **Reflection** *(added for portfolio)*
 
-This is the first paper in my coursework where I analyzed my own communication
-behavior instead of someone else's. It felt uncomfortable to write "I avoided this
-conflict and made it worse" in an assignment I was being graded on. But it's also the
-first time I understood that communication theory isn't just descriptive — it gives you
-a vocabulary for your own patterns, which is the precondition for changing them. I use
-that same self-diagnostic habit now when I look at my own drafts in CMST 4714, asking
-what intention I actually had versus what a reader would reasonably decode.
+This assignment was fascinating to create and research because it allowed me to combine my interests in communication, marketing, professional sales, and artificial intelligence. Through my research, I gained a deeper understanding of how businesses use technology to influence consumer behavior and improve their sales strategies. I also learned that while AI offers significant benefits to businesses, it is important to recognize the ethical responsibilities that come with collecting and using consumer data. This project strengthened my research, critical thinking, and professional writing skills while challenging me to communicate complex information in an accessible way. As I prepare for my professional career, I believe understanding the balance between technological innovation and ethical practices will be essential to my success.
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->
