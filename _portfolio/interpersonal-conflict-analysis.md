@@ -28,7 +28,7 @@ For my ENGL 1106 course at Virginia Tech, I developed a researched popular scien
 
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection**
 
 This assignment was fascinating to create and research because it allowed me to combine my interests in communication, marketing, professional sales, and artificial intelligence. Through my research, I gained a deeper understanding of how businesses use technology to influence consumer behavior and improve their sales strategies. I also learned that while AI offers significant benefits to businesses, it is important to recognize the ethical responsibilities that come with collecting and using consumer data. This project strengthened my research, critical thinking, and professional writing skills while challenging me to communicate complex information in an accessible way. As I prepare for my professional career, I believe understanding the balance between technological innovation and ethical practices will be essential to my success.
 
